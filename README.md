@@ -8,17 +8,17 @@ Claude Code, Codex и другие агенты в одном окне. Подк
 
 [Скачать установщики](https://github.com/Arokod/huecode-releases/releases) · [Сообщить об ошибке](https://github.com/Arokod/huecode-releases/issues/new/choose) · [Предложить улучшение](https://github.com/Arokod/huecode-releases/issues/new/choose)
 
-Здесь выходят сборки Huecode. Исходники приложения хранятся в отдельном закрытом репозитории. Если для вашей платформы ещё нет файла в Releases, значит сборка пока не опубликована.
+[Тестовая версия 0.1.0](https://github.com/Arokod/huecode-releases/releases/tag/v0.1.0) доступна для скачивания без аккаунта GitHub. Исходники приложения хранятся в отдельном закрытом репозитории.
 
 ## Какой файл выбрать
 
 | Система | Установщик |
 | --- | --- |
-| Windows 10 и 11 на Intel и AMD | `x64.exe` |
-| macOS на Apple Silicon | `arm64.dmg` |
-| macOS на Intel | `x64.dmg` |
-| Ubuntu и Debian на Intel и AMD | `x64.deb` |
-| Другие дистрибутивы Linux на Intel и AMD | `x64.AppImage` |
+| Windows 10 и 11 на Intel и AMD | [Скачать x64.exe](https://github.com/Arokod/huecode-releases/releases/download/v0.1.0/Huecode-0.1.0-x64.exe) |
+| macOS на Apple Silicon | [Скачать arm64.dmg](https://github.com/Arokod/huecode-releases/releases/download/v0.1.0/Huecode-0.1.0-arm64.dmg) |
+| macOS на Intel | [Скачать x64.dmg](https://github.com/Arokod/huecode-releases/releases/download/v0.1.0/Huecode-0.1.0-x64.dmg) |
+| Ubuntu и Debian на Intel и AMD | [Скачать x64.deb](https://github.com/Arokod/huecode-releases/releases/download/v0.1.0/Huecode-0.1.0-x64.deb) |
+| Другие дистрибутивы Linux на Intel и AMD | [Скачать x64.AppImage](https://github.com/Arokod/huecode-releases/releases/download/v0.1.0/Huecode-0.1.0-x64.AppImage) |
 
 Перед установкой сравните SHA-256 файла с указанной в релизе. В Windows используйте `Get-FileHash`, в macOS — `shasum -a 256`, в Linux — `sha256sum`. Первые тестовые сборки не подписаны коммерческими сертификатами. Проверка ОС может заблокировать запуск. Не отключайте системную защиту.
 
