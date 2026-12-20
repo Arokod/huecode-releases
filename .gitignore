@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!icon.png
+!LICENSE-T3.txt
+!THIRD-PARTY-NOTICES.txt
+!.github/
+!.github/ISSUE_TEMPLATE/
+!.github/ISSUE_TEMPLATE/*.md
